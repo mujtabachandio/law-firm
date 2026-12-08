@@ -115,6 +115,11 @@ export default function Nav({ setMobileToggle }) {
                 F.I.A Lawyer
               </Link>
             </li>
+            <li className="sub-service">
+              <Link to="/service/bail-lawyer-karachi" onClick={() => setMobileToggle(false)}>
+                Bail Lawyer
+              </Link>
+            </li>
             
             {/* Business & Corporate Services */}
             <li className="main-category">

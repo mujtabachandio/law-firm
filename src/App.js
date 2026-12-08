@@ -36,6 +36,7 @@ const PropertyLawPage = lazy(() => import('./components/Pages/services/PropertyL
 const CriminalLawPage = lazy(() => import('./components/Pages/services/CriminalLawPage'));
 const CorporateLawPage = lazy(() => import('./components/Pages/services/CorporateLawPage'));
 const FbrLawyerPage = lazy(() => import('./components/Pages/services/FbrLawyerPage'));
+const BailLawyerPage = lazy(() => import('./components/Pages/services/BailLawyerPage'));
 const DocumentationPage = lazy(() => import('./components/Pages/services/DocumentationPage'));
 const ImmigrationPage = lazy(() => import('./components/Pages/services/ImmigrationPage'));
 const BlogPage = lazy(() => import('./components/Pages/BlogPage'));
@@ -79,6 +80,7 @@ function App() {
         <Route path="/service/inheritance-of-property" element={<InheritanceOfPropertyPage />} />
         <Route path="/service/succession-certificate" element={<SuccessionCertificatePage />} />
         <Route path="/service/criminal-lawyer" element={<CriminalLawyerPage />} />
+        <Route path="/service/bail-lawyer-karachi" element={<BailLawyerPage />} />
         <Route path="/service/civil-lawyer" element={<CivilLawyerPage />} />
         <Route path="/service/fia-lawyer" element={<FiaLawyerPage />} />
         <Route path="/service/company-lawyer" element={<CompanyLawyerPage />} />

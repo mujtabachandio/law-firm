@@ -92,6 +92,11 @@
       "priority": "0.8"
     },
     {
+      "loc": "/service/bail-lawyer-karachi",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
       "loc": "/service/civil-lawyer",
       "changefreq": "monthly",
       "priority": "0.8"

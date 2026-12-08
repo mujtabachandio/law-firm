@@ -29,6 +29,13 @@ const CriminalLawPage = () => {
       subTitle: 'Specialized representation for Federal Investigation Agency cases, white-collar crimes, and federal legal proceedings.',
       imgUrl: '/images/F.I.A%20Lawyer.jpg',
       href: '/service/fia-lawyer',
+    },
+    {
+      iconUrl: '/images/icons/service_icon_4.svg',
+      title: 'Bail Lawyer',
+      subTitle: 'Pre-arrest, post-arrest, statutory and protective bail applications before the Sessions Courts and the Sindh High Court.',
+      imgUrl: '/images/Criminal%20Lawyer.jpg',
+      href: '/service/bail-lawyer-karachi',
     }
   ];
 
