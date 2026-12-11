@@ -1,0 +1,31 @@
+{
+  "trailingSlash": false,
+  "functions": {
+    "api/sitemap.js": {
+      "includeFiles": "api/_fallback/**"
+    }
+  },
+  "redirects": [
+    { "source": "/service/Family-Law", "destination": "/service/family-law", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/sitemap.xml", "destination": "/api/sitemap?type=index" },
+    { "source": "/sitemap-pages.xml", "destination": "/api/sitemap?type=pages" },
+    { "source": "/sitemap-posts.xml", "destination": "/api/sitemap?type=posts" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/static/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/index.html",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+    }
+  ]
+}
